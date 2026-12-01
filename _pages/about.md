@@ -27,6 +27,7 @@ My current research focuses on **Efficient and Interpretable Reasoning**. Previo
 
 # Publications
 
+- **K. Liu**, Z. Wang, Y. Liu, M. Zhao, X. Yang, S. Feng, Y. Zhang, and D. Wang, "[TRAM: Enhancing Multimodal Reasoning with Trajectory-Derived Auxiliary Memory](https://arxiv.org/abs/2608.01922)," in *Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)*, 2027, to appear.
 - **K. Liu**, Y. Liu, X. Yang, P. Wang, W. Zhang, S. Feng, Y. Zhang, and D. Wang, "[NEAT: Neuron-Based Early Exit for Large Reasoning Models](https://arxiv.org/abs/2602.02010)," in *Findings of the Association for Computational Linguistics: ACL 2026*, 2026.
 - **K. Liu**, Y. Liu, X. Yang, M. Wang, Z. Wang, S. Feng, D. Wang, and Y. Zhang, "[Delete and Refine: A Hierarchical Prompt Compression Framework for Large Language Model](https://doi.org/10.2139/ssrn.5510256)," *SSRN Electronic Journal*, 2025. doi: 10.2139/ssrn.5510256.
 - **K. Liu**, J. Qiang, Y. Li, Y. Zhu, Y. Yuan, K. Hua, and X. Wu, "[Multilingual Lexical Simplification via Zero-Shot Paraphrasing](https://doi.org/10.1109/TASLPRO.2025.3570945)," *IEEE/ACM Transactions on Audio, Speech, and Language Processing*, pp. 1-15, 2025. doi: 10.1109/TASLPRO.2025.3570945.
