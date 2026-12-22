@@ -22,8 +22,10 @@ I am a PhD student at Northeastern University and a member of the <a href='https
 During my master's study at Yangzhou University, I was advised by <a href='https://qiang2100.github.io/'>Prof. Jipeng Qiang</a>.
 
 # Research Interests
+I am learning to think about AI models at different levels of abstraction, from their microscopic mechanisms to their macroscopic behaviors.
 
-My current research focuses on **Efficient and Interpretable Reasoning**. Previously, my research focused on **Multilingual Text Simplification**.
+My recent work has focused on **Efficient and Interpretable Reasoning**. Previously, I worked on **Multilingual Text Simplification**.
+
 
 # Publications
 
